@@ -536,4 +536,49 @@ export const style = StyleSheet.create({
     fontWeight: "700",
     textAlign: "center",
   },
+  // ==========================================
+  // SELETOR DE HORÁRIO (REPOSIÇÃO)
+  // ==========================================
+
+  horarioLabel: {
+    fontSize: 14,
+    fontWeight: "700",
+    color: "#333",
+    textAlign: "center",
+    marginTop: 4,
+    marginBottom: 10,
+  },
+
+  horariosScrollContainer: {
+    paddingVertical: 4,
+    paddingHorizontal: 2,
+    gap: 8,
+  },
+
+  horarioChip: {
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderRadius: 10,
+    borderWidth: 1.5,
+    borderColor: "#DADADA",
+    backgroundColor: "#FFFFFF",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  horarioChipSelected: {
+    backgroundColor: "#6C63FF",
+    borderColor: "#6C63FF",
+  },
+
+  horarioChipText: {
+    fontSize: 14,
+    fontWeight: "600",
+    color: "#333",
+  },
+
+  horarioChipTextSelected: {
+    color: "#FFFFFF",
+    fontWeight: "700",
+  },
 });

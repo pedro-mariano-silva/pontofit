@@ -9,7 +9,7 @@ export const style = StyleSheet.create({
   contentContainer: {
     paddingHorizontal: 20,
     paddingTop: 60,
-    paddingBottom: 50,
+    paddingBottom: 80,
   },
 
   loadingContainer: {
@@ -204,6 +204,52 @@ export const style = StyleSheet.create({
     marginTop: 3,
   },
 
+  planBadge: {
+    alignSelf: "flex-start",
+    backgroundColor: "#F2F2F2",
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 6,
+    marginTop: 8,
+  },
+
+  planBadgeText: {
+    fontSize: 12,
+    fontWeight: "600",
+    color: "#444",
+  },
+
+  dueBadge: {
+    alignSelf: "flex-start",
+    backgroundColor: "#EEF4FF",
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 6,
+    marginTop: 6,
+  },
+
+  dueBadgeWarning: {
+    backgroundColor: "#FEF3C7",
+  },
+
+  dueBadgeToday: {
+    backgroundColor: "#FEE2E2",
+  },
+
+  dueBadgeText: {
+    fontSize: 12,
+    fontWeight: "600",
+    color: "#1D4ED8",
+  },
+
+  dueBadgeTextWarning: {
+    color: "#B45309",
+  },
+
+  dueBadgeTextToday: {
+    color: "#B91C1C",
+  },
+
   emptyCard: {
     backgroundColor: "#FFFFFF",
     borderRadius: 14,
@@ -254,19 +300,19 @@ export const style = StyleSheet.create({
     fontWeight: "700",
   },
 
-addStudentButton: {
-  height: 52,
-  backgroundColor: "#222",
-  borderRadius: 12,
-  justifyContent: "center",
-  alignItems: "center",
-  marginTop: 20,
-  marginBottom: 25,
-},
+  addStudentButton: {
+    height: 52,
+    backgroundColor: "#222",
+    borderRadius: 12,
+    justifyContent: "center",
+    alignItems: "center",
+    marginTop: 20,
+    marginBottom: 25,
+  },
 
-addStudentButtonText: {
-  color: "#FFFFFF",
-  fontSize: 15,
-  fontWeight: "700",
-},
+  addStudentButtonText: {
+    color: "#FFFFFF",
+    fontSize: 15,
+    fontWeight: "700",
+  },
 });
